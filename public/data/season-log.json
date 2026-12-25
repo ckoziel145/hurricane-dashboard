@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated": "2026-12-24T22:25:20.189Z",
+  "updated": "2026-12-25T13:08:01.498Z",
   "note": "Appended automatically by .github/workflows/refresh-season.yml from NHC CurrentStorms.json. Do not edit by hand unless correcting a record.",
   "storms": [
     {
